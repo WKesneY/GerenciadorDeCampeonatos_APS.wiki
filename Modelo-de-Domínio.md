@@ -2,7 +2,7 @@
 
 ***
 * ##  Lista de Categoria
-![lista de categoria](https://github.com/WKesneY/GerenciadorDeCampeonatos_APS/assets/117845508/58603b8c-a6a3-4cc0-badd-83104e8b09d1)
+![image](https://github.com/WKesneY/GerenciadorDeCampeonatos_APS/assets/117845508/18a21cec-9812-4a87-94fa-905a1b86be2e)
 
 ***
 * ##  Modelo de Domínio
