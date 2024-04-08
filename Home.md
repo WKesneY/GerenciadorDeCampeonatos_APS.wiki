@@ -1,4 +1,4 @@
-# Integrantes da equipe:
+# Integrantes da equipe
 ***
 
 * Wildney Kesney Rodrigues de Sousa - Matrícula: 535767;
