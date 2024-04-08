@@ -1,5 +1,5 @@
 
-# LISTA DE RISCO DE PROJETO
+# Lista de risco de projeto
 ## Riscos Técnicos 
 ### Em relação ao negócio
 
