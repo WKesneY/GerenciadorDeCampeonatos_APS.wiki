@@ -75,6 +75,7 @@ A frequência de ocorrência deste caso de uso depende da criação de novos cam
 ## Sortear Times para uma Partida
 
 Ator Principal: Administrador
+
 Interessados e Interesses:
 Administrador: Deseja realizar o sorteio justo dos times que participarão de uma partida.
 Times Participantes: Esperam ser sorteados de maneira justa e aleatória para as partidas.
