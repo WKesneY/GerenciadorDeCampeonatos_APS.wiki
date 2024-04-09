@@ -26,7 +26,7 @@
 
 # Casos de Uso Completos:
 
-* ## Filtrar Times para o Cadastro de Campeonato
+## Filtrar Times para o Cadastro de Campeonato
 Escopo: Sistema de Gerenciamento de Campeonatos
 
 Nível: Objetivo do Usuário
