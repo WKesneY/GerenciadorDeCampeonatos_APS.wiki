@@ -156,7 +156,7 @@ A frequência de ocorrência deste caso de uso depende da necessidade de atualiz
 
 ## Remover Conta de Usuário
 
-Ator Principal: Usuário
+Ator Principal: Usuário Autenticado
 
 * Interessados e Interesses:
 
