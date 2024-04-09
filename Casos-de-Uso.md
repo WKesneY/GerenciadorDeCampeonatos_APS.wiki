@@ -165,7 +165,7 @@ Saída: Mensagem de confirmação ou mensagem de erro.
 A frequência de ocorrência deste caso de uso depende da necessidade de atualizar informações do time, como mudanças na lista de competidores ou na imagem do escudo. Geralmente, os times podem precisar editar suas informações periodicamente.
 
 
-## * Remover Conta de Usuário
+## Remover Conta de Usuário
 Escopo: Sistema de Gerenciamento de Contas
 
 Nível: Objetivo do Usuário
