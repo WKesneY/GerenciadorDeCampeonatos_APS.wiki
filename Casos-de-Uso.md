@@ -75,8 +75,7 @@ Saída: Lista dos times selecionados para o campeonato.
 
 A frequência de ocorrência deste caso de uso depende da criação de novos campeonatos pelos usuários organizadores. Isso pode acontecer com frequência variável, dependendo da dinâmica do sistema.
 
-## Editar Dados de Time
-*Sortear Times para uma Partida
+## Sortear Times para uma Partida
 Escopo: Sistema de Gerenciamento de Competição Esportiva
 
 Nível: Objetivo do Usuário
