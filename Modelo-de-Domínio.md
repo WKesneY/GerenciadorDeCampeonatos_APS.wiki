@@ -6,7 +6,8 @@
 
 
 ***
-## Classes de Domínio Candidatas
+* ## Classes de Domínio Candidatas
+![usuario (1)](https://github.com/WKesneY/GerenciadorDeCampeonatos_APS/assets/117845508/3b1fa6e5-4080-4953-8d5d-3c70a0039e95)
 
 ***
 * ##  Modelo de Domínio
