@@ -33,18 +33,21 @@ Nível: Objetivo do Usuário
 
 Ator Principal: Usuário Autenticado (Organizador do Campeonato)
 
-Interessados e Interesses:
+* Interessados e Interesses:
 
 Usuário Autenticado: Deseja selecionar os times que participarão do campeonato a ser criado.
-Pré-condições:
+
+* Pré-condições:
 
 O usuário autenticado deve estar logado no sistema.
 O sistema deve conter uma lista de times disponíveis para o cadastro no campeonato.
-Garantia de Sucesso:
+
+* Garantia de Sucesso:
 
 O usuário autenticado seleciona os times desejados para o campeonato.
 A lista de times selecionados é registrada com sucesso para o campeonato.
-Cenário de Sucesso Principal:
+
+* Cenário de Sucesso Principal:
 
 O usuário autenticado acessa a página de criação de um novo campeonato.
 O sistema lista todos os times disponíveis para o cadastro.
@@ -53,14 +56,15 @@ O usuário autenticado marca os times desejados para o campeonato.
 O sistema registra os times selecionados para o campeonato.
 O usuário autenticado continua o processo de criação do campeonato, fornecendo outras informações necessárias, como datas, formato e regras.
 O campeonato é criado com os times selecionados.
-Extensões:
+
+* Extensões:
 
 Se o usuário autenticado não encontrar os times desejados na lista ou os critérios de filtragem não produzirem resultados, o sistema deve informar ao usuário que nenhum time atende aos critérios selecionados.
-Requisitos Especiais:
+* Requisitos Especiais:
 
 O sistema deve ser capaz de suportar a filtragem eficiente de times com base em diversos critérios, dependendo das necessidades do usuário organizador do campeonato.
 A interface do usuário deve ser intuitiva e amigável, facilitando a seleção e a filtragem dos times.
-Lista de Variantes Tecnológicas e de Dados:
+* Lista de Variantes Tecnológicas e de Dados:
 
 O sistema deve ser capaz de lidar com grandes listas de times e aplicar filtragens eficientes em tempo real.
 Métodos de Entrada e Saída e Formatos de Dados Variáveis:
