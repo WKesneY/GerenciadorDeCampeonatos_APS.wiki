@@ -27,9 +27,6 @@
 # Casos de Uso Completos:
 
 ## Filtrar Times para o Cadastro de Campeonato
-Escopo: Sistema de Gerenciamento de Campeonatos
-
-Nível: Objetivo do Usuário
 
 Ator Principal: Usuário Autenticado (Organizador do Campeonato)
 
@@ -76,16 +73,12 @@ Saída: Lista dos times selecionados para o campeonato.
 A frequência de ocorrência deste caso de uso depende da criação de novos campeonatos pelos usuários organizadores. Isso pode acontecer com frequência variável, dependendo da dinâmica do sistema.
 
 ## Sortear Times para uma Partida
-Escopo: Sistema de Gerenciamento de Competição Esportiva
-
-Nível: Objetivo do Usuário
 
 Ator Principal: Administrador
-
 Interessados e Interesses:
-
 Administrador: Deseja realizar o sorteio justo dos times que participarão de uma partida.
 Times Participantes: Esperam ser sorteados de maneira justa e aleatória para as partidas.
+
 * Pré-condições:
 
 O administrador deve estar autenticado no sistema.
@@ -119,10 +112,6 @@ Frequência de Ocorrência:
 
 A frequência de ocorrência deste caso de uso depende do agendamento de partidas e da necessidade de realizar sorteios para determinar os times participantes. Geralmente, isso ocorre antes do início de cada partida.
 ## Editar Dados de Time
-
-Escopo: Sistema de Gerenciamento de Times
-
-Nível: Objetivo do Usuário
 
 Ator Principal: Usuario
 
@@ -166,9 +155,6 @@ A frequência de ocorrência deste caso de uso depende da necessidade de atualiz
 
 
 ## Remover Conta de Usuário
-Escopo: Sistema de Gerenciamento de Contas
-
-Nível: Objetivo do Usuário
 
 Ator Principal: Usuário
 
