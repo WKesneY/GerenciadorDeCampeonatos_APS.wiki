@@ -119,6 +119,7 @@ Frequência de Ocorrência:
 
 A frequência de ocorrência deste caso de uso depende do agendamento de partidas e da necessidade de realizar sorteios para determinar os times participantes. Geralmente, isso ocorre antes do início de cada partida.
 * ##Editar Dados de Time
+
 Escopo: Sistema de Gerenciamento de Times
 
 Nível: Objetivo do Usuário
