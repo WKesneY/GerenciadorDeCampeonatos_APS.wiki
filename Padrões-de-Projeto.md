@@ -7,3 +7,6 @@
 ![image](https://github.com/user-attachments/assets/9af62340-233b-4b91-b534-9fcd5138d1e3)
 ### Singleton
 ![image](https://github.com/user-attachments/assets/ffa06392-e7f1-407a-ab4a-abb461ea202a)
+### Iterator
+![image](https://github.com/user-attachments/assets/e9249d75-0d01-446e-b737-fd37be7ca441)
+
